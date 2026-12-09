@@ -4,7 +4,9 @@
     "dependencies": {
         "device": "*",
         "sprite-scaling": "*",
-        "Timers": "github:microsoft/arcade-timers#v1.1.0"
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "arcade-fancy-text": "github:riknoll/arcade-fancy-text#v0.2.1",
+        "sprite-fx": "github:kohanmathers/makecodespritefx#v1.3.0"
     },
     "files": [
         "main.blocks",
@@ -20,7 +22,7 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "4.0.8",
+        "target": "4.1.33",
         "targetId": "arcade"
     },
     "supportedTargets": [
