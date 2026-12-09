@@ -1,7 +1,10 @@
  
+the github makecode player is awful and doesnt load correctly, use this instead
+
+[https://thegamingdead.github.io/sans-fight-microsoft-makecode-arcade/](https://thegamingdead.github.io/sans-fight-microsoft-makecode-arcade/)
 
 
-> Open this page at [https://thegamingdead.github.io/sans-fight-microsoft-makecode-arcade/](https://thegamingdead.github.io/sans-fight-microsoft-makecode-arcade/)
+> Open this page at [https://arcade.makecode.com/S63307-48823-70943-41639/](https://arcade.makecode.com/S63307-48823-70943-41639/)
 
 ## Use as Extension
 
